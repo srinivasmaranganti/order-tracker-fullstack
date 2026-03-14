@@ -1,0 +1,33 @@
+# Requirements
+
+This project is intentionally lightweight and self‑contained.
+It does **not** require any external Python packages, machine learning libraries, or cloud services.
+
+---
+
+## 🐍 Python Version
+
+You must have:
+
+- **Python 3.9 or higher**
+
+To check your version:
+
+```bash
+python --version
+
+agentic-underwriter/
+│
+├── main.py
+├── README.md
+├── requirements.txt
+│
+├── src/
+│   ├── agents/
+│   ├── tools/
+│   ├── retrieval/
+│   └── models/
+│
+└── data/
+    ├── applications.json
+    └── policies/
